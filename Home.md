@@ -1,1 +1,1 @@
-Welcome to the -7DaysOfCode challenge
+Welcome to the -7DaysOfCode challenge-
